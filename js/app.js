@@ -51,7 +51,11 @@
 
   /* ---------- animasi loading (hanya sekali per sesi, tanpa gambar/library tambahan) ---------- */
   // Mode lewat js/config.js -> preloader: "session" (default, sekali per sesi) | "always" | "off"
-  const preMode = cfg.preloader || "session";
+  // Lewati preloader untuk crawler/bot/headless/reduced-motion agar konten langsung terlihat dan LCP tidak tertahan.
+  const isBot = !!(navigator.webdriver || /bot|crawl|spider|google|bing|slurp|duckduck|yandex|baidu|lighthouse|headless|prerender|applebot|oai-searchbot|gptbot|claudebot|perplexity|facebookexternalhit|twitterbot|whatsapp|telegrambot/i.test(navigator.userAgent || ""));
+  const reducedMotion = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
+  const preMode = (isBot || reducedMotion) ? "off" : (cfg.preloader || "session");
+  if (!isBot && !reducedMotion) document.documentElement.classList.add("gd-anim");
   let preActive = false;
   try {
     preActive = preMode === "always" || (preMode === "session" && !(() => { try { return sessionStorage.getItem("gradiend_intro"); } catch (e) { return null; } })());
@@ -131,7 +135,10 @@ html.gd-lock,html.gd-lock body{overflow:hidden}
     document.querySelector("[data-menu]")?.addEventListener("click", () => nav?.classList.toggle("mobile-open"));
     document.querySelectorAll(".nav-links a").forEach(a => a.addEventListener("click", () => nav?.classList.remove("mobile-open")));
 
-    const current = /^\/fikih(\/|\.html$)/.test(location.pathname) ? "fikih.html" : (location.pathname.split("/").pop() || "index.html").toLowerCase();
+    const current = /^\/fikih(\/|\.html$)/.test(location.pathname) ? "fikih.html"
+      : /^\/quran(\/|\.html$)/.test(location.pathname) ? "quran.html"
+      : /^\/artikel(\/|\.html$)/.test(location.pathname) ? "event.html"
+      : (location.pathname.split("/").pop() || "index.html").toLowerCase();
     document.querySelectorAll(".nav-links a[data-page]").forEach(a => {
       if (a.dataset.page === current) a.classList.add("active");
     });
@@ -152,6 +159,10 @@ html.gd-lock,html.gd-lock body{overflow:hidden}
 
     // animasi muncul saat di-scroll; kalau loading masih tampil, tunggu sampai selesai agar tidak terbuang di balik overlay
     const startReveal = () => {
+      if (isBot || reducedMotion || typeof IntersectionObserver === "undefined") {
+        document.querySelectorAll(".reveal").forEach(el => el.classList.add("show"));
+        return;
+      }
       const observer = new IntersectionObserver(entries => entries.forEach(x => {
         if (x.isIntersecting) { x.target.classList.add("show"); observer.unobserve(x.target); }
       }), { threshold: .12 });

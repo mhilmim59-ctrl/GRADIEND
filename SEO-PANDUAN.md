@@ -11,7 +11,7 @@ Di semua tempat (website, Instagram, grup, tautan), tulis nama lengkap yang **ko
 
 ## 2. Setelah deploy (sekali saja)
 1. Buka `https://gradiend.vercel.app/robots.txt`, `/sitemap.xml`, `/llms.txt`, dan `/artikel/phbi-maulid-gema-2026.html`. Semua harus terbuka.
-2. **Google Search Console** → Sitemaps → kirim `sitemap.xml` (sudah ada 126 URL). Lalu **Inspeksi URL** → tempel beranda → **Minta pengindeksan**. Ulangi untuk `quran.html`, `doa.html`, `jadwal-salat.html`, `event.html`.
+2. **Google Search Console** → Sitemaps → kirim `sitemap.xml` (sudah ada 140 URL). Lalu **Inspeksi URL** → tempel beranda → **Minta pengindeksan**. Ulangi untuk `quran.html`, `doa.html`, `jadwal-salat.html`, `event.html`, `fikih.html`.
 3. **Bing Webmaster Tools** (bing.com/webmasters) → Import dari Google Search Console → kirim sitemap. ChatGPT dan beberapa asisten AI memakai indeks Bing.
 4. **IndexNow** (memberi tahu Bing/Yandex lebih cepat): setelah deploy selesai, jalankan `node scripts/indexnow.js`. Kunci sudah ada di root: `dc713789d9bd17e3cbe48d3b6fcce219.txt`.
 5. Vercel → Settings → Security: pastikan *Attack Challenge Mode* dan *Bot Protection* **mati**, agar crawler tidak diblokir.

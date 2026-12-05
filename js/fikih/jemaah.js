@@ -142,7 +142,7 @@ window.GRADIEND_FIKIH.jemaah = {
         { t: "ul", items: ["Mandi sebelum berangkat Jumat.", "Memakai pakaian bersih dan terbaik serta wangi-wangian.", "Memotong kuku dan merapikan diri.", "Bersegera berangkat ke masjid.", "Memperbanyak salawat kepada Nabi SAW.", "Membaca surat Al-Kahfi pada hari atau malam Jumat; sebagian ulama menilai hadisnya sahih."] },
         { t: "h", x: "Niat dan bacaan salat Jumat" },
         { t: "ib", k: "jumat" },
-        { t: "link", href: "quran.html?s=18", x: "Buka surat Al-Kahfi" },
+        { t: "link", href: "quran/al-kahf.html", x: "Buka surat Al-Kahfi" },
         { t: "box", judul: "Yang perlu diingat", items: ["Syarat wajib: Islam, baligh, berakal, laki-laki, merdeka, mukim, sehat.", "Syarat sah: di wilayah pemukiman, 40 orang jemaah, waktu Zuhur, didahului dua khutbah, tidak ada Jumat lain yang mendahului di tempat yang sama."] }
       ]
     },

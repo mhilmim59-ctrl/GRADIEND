@@ -85,8 +85,10 @@ function fill(file, name, content) {
 const step = (label, fn) => { try { fn(); console.log("ok  ", label); } catch (e) { warn(label, e && e.message); } };
 
 /* ---------- 1. daftar surah (untuk crawler; di browser diganti data dari API) ---------- */
+const surahSlug = n => String(n || "").toLowerCase().replace(/['’`]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const SURAH = `Al-Fatihah|Pembukaan|7;Al-Baqarah|Sapi Betina|286;Ali 'Imran|Keluarga Imran|200;An-Nisa'|Wanita|176;Al-Ma'idah|Hidangan|120;Al-An'am|Binatang Ternak|165;Al-A'raf|Tempat yang Tertinggi|206;Al-Anfal|Harta Rampasan Perang|75;At-Taubah|Pengampunan|129;Yunus|Nabi Yunus|109;Hud|Nabi Hud|123;Yusuf|Nabi Yusuf|111;Ar-Ra'd|Guruh|43;Ibrahim|Nabi Ibrahim|52;Al-Hijr|Gunung Al-Hijr|99;An-Nahl|Lebah|128;Al-Isra'|Perjalanan Malam|111;Al-Kahf|Gua|110;Maryam|Maryam|98;Ta Ha|Ta Ha|135;Al-Anbiya'|Para Nabi|112;Al-Hajj|Haji|78;Al-Mu'minun|Orang-orang Mukmin|118;An-Nur|Cahaya|64;Al-Furqan|Pembeda|77;Asy-Syu'ara'|Para Penyair|227;An-Naml|Semut|93;Al-Qasas|Kisah-kisah|88;Al-'Ankabut|Laba-laba|69;Ar-Rum|Bangsa Romawi|60;Luqman|Luqman|34;As-Sajdah|Sujud|30;Al-Ahzab|Golongan yang Bersekutu|73;Saba'|Kaum Saba'|54;Fatir|Pencipta|45;Ya Sin|Yasin|83;As-Saffat|Barisan-barisan|182;Sad|Sad|88;Az-Zumar|Rombongan|75;Gafir|Maha Pengampun|85;Fussilat|Yang Dijelaskan|54;Asy-Syura|Musyawarah|53;Az-Zukhruf|Perhiasan|89;Ad-Dukhan|Kabut|59;Al-Jasiyah|Yang Berlutut|37;Al-Ahqaf|Bukit Pasir|35;Muhammad|Nabi Muhammad|38;Al-Fath|Kemenangan|29;Al-Hujurat|Kamar-kamar|18;Qaf|Qaf|45;Az-Zariyat|Angin yang Menerbangkan|60;At-Tur|Bukit|49;An-Najm|Bintang|62;Al-Qamar|Bulan|55;Ar-Rahman|Yang Maha Pengasih|78;Al-Waqi'ah|Hari Kiamat|96;Al-Hadid|Besi|29;Al-Mujadalah|Perempuan yang Menggugat|22;Al-Hasyr|Pengusiran|24;Al-Mumtahanah|Perempuan yang Diuji|13;As-Saff|Barisan|14;Al-Jumu'ah|Hari Jumat|11;Al-Munafiqun|Orang-orang Munafik|11;At-Tagabun|Hari Dinampakkan Kesalahan|18;At-Talaq|Talak|12;At-Tahrim|Mengharamkan|12;Al-Mulk|Kerajaan|30;Al-Qalam|Pena|52;Al-Haqqah|Hari Kiamat|52;Al-Ma'arij|Tempat Naik|44;Nuh|Nabi Nuh|28;Al-Jinn|Jin|28;Al-Muzzammil|Orang yang Berselimut|20;Al-Muddassir|Orang yang Berkemul|56;Al-Qiyamah|Hari Kiamat|40;Al-Insan|Manusia|31;Al-Mursalat|Malaikat yang Diutus|50;An-Naba'|Berita Besar|40;An-Nazi'at|Malaikat yang Mencabut|46;'Abasa|Ia Bermuka Masam|42;At-Takwir|Menggulung|29;Al-Infitar|Terbelah|19;Al-Mutaffifin|Orang yang Curang|36;Al-Insyiqaq|Terbelah|25;Al-Buruj|Gugusan Bintang|22;At-Tariq|Yang Datang di Malam Hari|17;Al-A'la|Yang Paling Tinggi|19;Al-Gasyiyah|Hari Pembalasan|26;Al-Fajr|Fajar|30;Al-Balad|Negeri|20;Asy-Syams|Matahari|15;Al-Lail|Malam|21;Ad-Duha|Waktu Duha|11;Asy-Syarh|Pelapangan|8;At-Tin|Buah Tin|8;Al-'Alaq|Segumpal Darah|19;Al-Qadr|Kemuliaan|5;Al-Bayyinah|Bukti yang Nyata|8;Az-Zalzalah|Guncangan|8;Al-'Adiyat|Kuda Perang yang Berlari|11;Al-Qari'ah|Hari Kiamat|11;At-Takasur|Bermegah-megahan|8;Al-'Asr|Masa|3;Al-Humazah|Pengumpat|9;Al-Fil|Gajah|5;Quraisy|Suku Quraisy|4;Al-Ma'un|Barang-barang Berguna|7;Al-Kausar|Nikmat yang Banyak|3;Al-Kafirun|Orang-orang Kafir|6;An-Nasr|Pertolongan|3;Al-Lahab|Gejolak Api|5;Al-Ikhlas|Ikhlas|4;Al-Falaq|Waktu Subuh|5;An-Nas|Manusia|6`
-  .split(";").map((x, i) => { const [nama, arti, ayat] = x.split("|"); return { n: i + 1, nama, arti, ayat: +ayat }; });
+  .split(";").map((x, i) => { const [nama, arti, ayat] = x.split("|"); return { n: i + 1, nama, arti, ayat: +ayat, slug: surahSlug(nama) }; });
+const surahByNo = n => SURAH[n - 1];
 if (SURAH.length !== 114 || SURAH.reduce((a, s) => a + s.ayat, 0) !== 6236) throw new Error("data surah tidak valid (harus 114 surah / 6236 ayat)");
 
 /* ---------- 2. konten statis per halaman ---------- */
@@ -102,7 +104,7 @@ step("event & beranda", () => {
 
 step("daftar surah", () => {
   fill("quran.html", "SEO", `<h2 style="margin:0 0 14px">Daftar 114 surah Al-Qur'an</h2><div class="seo-surah">` +
-    SURAH.map(s => `<a class="card" href="quran.html?s=${s.n}"><b>${s.n}. ${esc(s.nama)}</b><span>${esc(s.arti)} · ${s.ayat} ayat</span></a>`).join("") + "</div>");
+    SURAH.map(s => `<a class="card" href="quran/${s.slug}.html"><b>${s.n}. ${esc(s.nama)}</b><span>${esc(s.arti)} · ${s.ayat} ayat</span></a>`).join("") + "</div>");
 });
 
 const doa = load("js/doa.js"), DOA = doa.GRADIEND_DOA || [], KAT = doa.GRADIEND_DOA_KATEGORI || [];
@@ -132,7 +134,7 @@ const IB = load("js/ibadah.js").GRADIEND_IBADAH || {};
 const ibRead = b => `<div class="ib-read">${b.label ? `<div class="ib-read-label">${esc(b.label)}</div>` : ""}<div class="ib-ar" lang="ar" dir="rtl">${esc(b.ar)}</div><div class="ib-lat">${esc(b.latin)}</div><div class="ib-arti">${esc(b.arti)}</div>${b.sumber ? `<div class="ib-src">${esc(b.sumber)}</div>` : ""}</div>`;
 const ibTag = j => `<span class="ib-tag ib-${esc(String(j).toLowerCase())}">${esc(j)}</span>`;
 const ibSteps = list => `<ol class="ib-steps">${(list || []).map(x => `<li class="ib-step"><div class="ib-step-head"><h4>${esc(x.judul)}</h4>${x.jenis ? ibTag(x.jenis) : ""}</div><p>${esc(x.isi)}</p>${(x.bacaan || []).map(ibRead).join("")}</li>`).join("")}</ol>`;
-const ibSurat = list => (list && list.length) ? `<div class="ib-surat"><b>Bacaan surat setelah Al-Fatihah:</b> ${list.map(x => `${x.r ? `<span class="ib-r">${esc(x.r)}</span> ` : ""}<a href="quran.html?s=${x.n}">${esc(x.nama)}</a>`).join(" · ")}</div>` : "";
+const ibSurat = list => (list && list.length) ? `<div class="ib-surat"><b>Bacaan surat setelah Al-Fatihah:</b> ${list.map(x => { const s = surahByNo(x.n); return `${x.r ? `<span class="ib-r">${esc(x.r)}</span> ` : ""}<a href="quran/${s ? s.slug : x.n}.html">${esc(x.nama)}</a>`; }).join(" · ")}</div>` : "";
 const ibUl = a => `<ul class="ib-list">${(a || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
 const ibOl = a => `<ol class="ib-list">${(a || []).map(x => `<li>${esc(x)}</li>`).join("")}</ol>`;
 const ibTable = (head, rows) => `<div class="ib-table-wrap"><table class="ib-table"><thead><tr>${head.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => `<td>${i === 0 ? `<b>${esc(c)}</b>` : esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
@@ -148,7 +150,7 @@ const ibPiece = k => {
     case "gerakan": return `<p>Berikut urutan satu rakaat sampai salam, lengkap dengan bacaannya. Label <b>Rukun</b> berarti bagian yang menentukan sahnya salat, sedangkan <b>Sunnah</b> menyempurnakan salat.</p>
       ${ibSteps(IB.gerakan)}<p>${esc(IB.tuma)}</p>
       <h3 class="fk-h">Susunan rakaat</h3><div class="ib-cards">${(IB.susunan || []).map(x => `<div class="card ib-card"><h4>${esc(x.judul)}</h4><p>${esc(x.isi)}</p></div>`).join("")}</div>`;
-    case "dzikir": return `<p>${esc(IB.dzikir.intro)}</p>${(IB.dzikir.bacaan || []).map(ibRead).join("")}<p style="margin-top:12px">${esc(IB.dzikir.catatan)} <a href="quran.html?s=2" style="color:var(--green);font-weight:800">Buka surat Al-Baqarah</a></p>`;
+    case "dzikir": return `<p>${esc(IB.dzikir.intro)}</p>${(IB.dzikir.bacaan || []).map(ibRead).join("")}<p style="margin-top:12px">${esc(IB.dzikir.catatan)} <a href="quran/al-baqarah.html" style="color:var(--green);font-weight:800">Buka surat Al-Baqarah</a></p>`;
     case "sunnah": return `<p>${esc(IB.sunnahIntro)}</p>
       <h3 class="fk-h">Salat sunnah rawatib (mengiringi salat fardu)</h3>
       ${ibTable(["Salat fardu", "Sebelum", "Sesudah"], (IB.rawatib || []).map(r => [r.waktu, r.sebelum, r.sesudah]))}
@@ -338,7 +340,7 @@ step("fikih", () => {
       default: warn("jenis blok tidak dikenal:", b.t); return "";
     }
   };
-  const topic = t => `<article class="fk-topic" id="${esc(t.id)}"><h2>${esc(t.judul)}</h2><p class="fk-intinya">${inl(t.intinya || "")}</p>${(t.isi || []).map(block).join("")}<p class="fk-up"><a href="#fk-top">Kembali ke daftar isi</a></p></article>`;
+  const topic = (t, slug) => `<article class="fk-topic" id="${esc(t.id)}"><h2>${esc(t.judul)}</h2><p class="fk-intinya">${inl(t.intinya || "")}</p>${(t.isi || []).map(block).join("")}<p class="fk-up"><a href="fikih/${esc(slug)}.html#fk-top">Kembali ke daftar isi</a></p></article>`;
 
   /* kerangka halaman dari sejarah.html (menu, footer, skrip) */
   const shell = read("sejarah.html");
@@ -384,8 +386,8 @@ step("fikih", () => {
   <div class="section-head"><div><div class="eyebrow">Fikih · Bab ${b.no}</div><h1 class="section-title">${esc(b.judul)}</h1><p class="section-sub">${esc(b.ringkas)}</p></div></div>
   ${notice}
   <div class="fk-layout">
-    <aside class="fk-toc"><details open><summary><i class="fa-solid fa-list"></i> Daftar isi</summary><ol>${T.map(t => `<li><a href="#${esc(t.id)}">${esc(t.judul)}</a></li>`).join("")}</ol></details></aside>
-    <div class="fk-content">${T.map(topic).join("")}
+    <aside class="fk-toc"><details open><summary><i class="fa-solid fa-list"></i> Daftar isi</summary><ol>${T.map(t => `<li><a href="fikih/${esc(b.slug)}.html#${esc(t.id)}">${esc(t.judul)}</a></li>`).join("")}</ol></details></aside>
+    <div class="fk-content">${T.map(t => topic(t, b.slug)).join("")}
       ${(d.rujukan || []).length ? `<section class="fk-ref"><h3 class="fk-h">Rujukan</h3><ul class="fk-list">${d.rujukan.map(r => `<li>${esc(r)}</li>`).join("")}</ul></section>` : ""}
       <nav class="fk-pn" aria-label="Bab lainnya">${prev ? `<a href="fikih/${prev.slug}.html">‹ ${esc(prev.judul)}</a>` : "<span></span>"}${next ? `<a href="fikih/${next.slug}.html">${esc(next.judul)} ›</a>` : "<span></span>"}</nav>
     </div>
@@ -469,6 +471,77 @@ const ABOUT = {
 };
 step("blok tentang halaman", () => { for (const f in ABOUT) fill(f, "SEO-ABOUT", ABOUT[f]); });
 
+/* ---------- 3b. halaman statis per surah: quran/<slug>.html ---------- */
+step("halaman surah statis", () => {
+  const tpl = read("quran.html");
+  if (!/<!--SEO-HEAD:START-->/.test(tpl) || !/<!--SEO:START-->/.test(tpl)) throw new Error("penanda quran.html tidak lengkap");
+  fs.rmSync(path.join(ROOT, "quran"), { recursive: true, force: true });
+  SURAH.forEach((s, idx) => {
+    const url = `${SITE}/quran/${s.slug}.html`;
+    const title = `Surat ${s.nama} (${s.arti}): Arab, Latin & Terjemahan | GRADIEND Rohis 62`;
+    const desc = `Baca Surat ${s.nama} (${s.arti}), surah ke-${s.n} dalam Al-Qur'an (${s.ayat} ayat): teks Arab mushaf Indonesia, tajwid berwarna, transliterasi Latin, terjemahan Indonesia (Kemenag RI), tafsir, dan murottal.`;
+    const prev = SURAH[idx - 1], next = SURAH[idx + 1];
+    const ld = { "@context": "https://schema.org", "@graph": [
+      { "@type": "WebPage", "@id": url + "#webpage", url, name: title, description: desc, inLanguage: "id-ID", isPartOf: { "@id": SITE_ID }, publisher: { "@id": ORG_ID }, breadcrumb: { "@id": url + "#breadcrumb" }, primaryImageOfPage: { "@type": "ImageObject", url: OG } },
+      { "@type": "BreadcrumbList", "@id": url + "#breadcrumb", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Beranda", item: SITE + "/" },
+        { "@type": "ListItem", position: 2, name: "Al-Qur'an", item: SITE + "/quran.html" },
+        { "@type": "ListItem", position: 3, name: `Surat ${s.nama}`, item: url }] }
+    ] };
+    const head = `<!--SEO-HEAD:START-->
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="GRADIEND — Rohis SMAN 62 Jakarta">
+<meta name="theme-color" content="#0c6b4d">
+<meta name="application-name" content="GRADIEND">
+<meta name="geo.region" content="ID-JK"><meta name="geo.placename" content="Jakarta">
+<link rel="canonical" href="${url}">
+<link rel="alternate" hreflang="id" href="${url}">
+<link rel="alternate" hreflang="x-default" href="${url}">
+<meta property="og:url" content="${url}">
+<meta property="og:site_name" content="GRADIEND Rohis 62">
+<meta property="og:locale" content="id_ID">
+<meta property="og:type" content="website">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:image" content="${OG}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GRADIEND — Generasi Dakwah Islam Enam Dua, Rohis SMAN 62 Jakarta">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(desc)}">
+<meta name="twitter:image" content="${OG}">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<script type="application/ld+json">${jsonForScript(ld)}</script>
+<!--SEO-HEAD:END-->`;
+    const box = `<!--SEO:START-->
+  <nav class="fk-crumb" aria-label="Remah roti"><a href="/">Beranda</a> <span>›</span> <a href="quran.html">Al-Qur'an</a> <span>›</span> <span>Surat ${esc(s.nama)}</span></nav>
+  <a class="back-link" href="quran.html"><i class="fa-solid fa-arrow-left"></i> Semua surah</a>
+  <div class="card reader-head">
+   <div class="eyebrow">Surah ke-${s.n} · ${s.ayat} ayat</div>
+   <h1>Surat ${esc(s.nama)}</h1><p>${esc(s.arti)}</p>
+  </div>
+  <div class="card" style="padding:20px;margin-bottom:16px">
+   <p style="margin:0 0 10px;line-height:1.85">Surat <b>${esc(s.nama)}</b> (arti: <i>${esc(s.arti)}</i>) adalah surah ke-${s.n} dalam Al-Qur'an yang terdiri atas ${s.ayat} ayat. Halaman Al-Qur'an GRADIEND Rohis 62 menyajikan teks Arab bergaya mushaf Indonesia (Kemenag RI via equran.id), warna hukum tajwid (Quran.com), transliterasi Latin, terjemahan bahasa Indonesia, tafsir per ayat, serta audio murottal dari Misyari Rasyid Al-Afasy.</p>
+   <p class="helper" style="margin:0">Memuat teks ayat lengkap, tajwid berwarna, tafsir, dan audio murottal…</p>
+  </div>
+  <div class="reader-nav">
+   ${prev ? `<a class="btn btn-secondary" href="quran/${prev.slug}.html"><i class="fa-solid fa-chevron-left"></i> ${prev.n}. ${esc(prev.nama)}</a>` : "<span></span>"}
+   ${next ? `<a class="btn btn-primary" href="quran/${next.slug}.html">${next.n}. ${esc(next.nama)} <i class="fa-solid fa-chevron-right"></i></a>` : "<span></span>"}
+  </div>
+<!--SEO:END-->`;
+    let out = tpl;
+    if (!/<base /.test(out)) out = out.replace(/<meta name="viewport"[^>]*>/, m => `${m}\n<base href="/">`);
+    out = out
+      .replace(/<section class="page-hero">/, '<section class="page-hero" hidden>')
+      .replace(/<!--SEO-HEAD:START-->[\s\S]*?<!--SEO-HEAD:END-->/, () => `<script>window.GRADIEND_SURAH_NO=${s.n};</script>${head}`)
+      .replace(/<!--SEO:START-->[\s\S]*?<!--SEO:END-->/, () => box);
+    write(`quran/${s.slug}.html`, out);
+  });
+  console.log(`      ${SURAH.length} halaman surah dibuat`);
+});
+
 /* ---------- 4. halaman statis per artikel: artikel/<id>.html ---------- */
 step("halaman artikel statis", () => {
   const tpl = read("artikel.html");
@@ -529,7 +602,7 @@ step("sitemap.xml", () => {
    ["/tajwid.html", null, "0.8"], ["/tasbih.html", null, "0.6"], ["/event.html", latest, "0.7"], ["/sejarah.html", null, "0.6"], ["/media-sosial.html", null, "0.5"], ["/kontak.html", null, "0.5"]]
     .forEach(([l, m, p]) => add(l, m, p));
   FK_URLS.forEach((u, i) => add(u, null, i === 0 ? "0.8" : "0.7"));
-  SURAH.forEach(s => add(`/quran.html?s=${s.n}`, null, "0.6"));
+  SURAH.forEach(s => add(`/quran/${s.slug}.html`, null, "0.6"));
   events.forEach(e => add(`/artikel/${encodeURIComponent(e.id)}.html`, e.date, "0.7"));
   write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${U.join("\n")}\n</urlset>\n`);
   console.log(`      ${U.length} URL`);

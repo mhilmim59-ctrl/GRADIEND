@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gradiend.vercel.app/</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -31,7 +31,7 @@
   </url>
   <url>
     <loc>https://gradiend.vercel.app/event.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -91,464 +91,479 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=1</loc>
+    <loc>https://gradiend.vercel.app/quran/al-fatihah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=2</loc>
+    <loc>https://gradiend.vercel.app/quran/al-baqarah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=3</loc>
+    <loc>https://gradiend.vercel.app/quran/ali-imran.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=4</loc>
+    <loc>https://gradiend.vercel.app/quran/an-nisa.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=5</loc>
+    <loc>https://gradiend.vercel.app/quran/al-maidah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=6</loc>
+    <loc>https://gradiend.vercel.app/quran/al-anam.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=7</loc>
+    <loc>https://gradiend.vercel.app/quran/al-araf.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=8</loc>
+    <loc>https://gradiend.vercel.app/quran/al-anfal.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=9</loc>
+    <loc>https://gradiend.vercel.app/quran/at-taubah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=10</loc>
+    <loc>https://gradiend.vercel.app/quran/yunus.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=11</loc>
+    <loc>https://gradiend.vercel.app/quran/hud.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=12</loc>
+    <loc>https://gradiend.vercel.app/quran/yusuf.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=13</loc>
+    <loc>https://gradiend.vercel.app/quran/ar-rad.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=14</loc>
+    <loc>https://gradiend.vercel.app/quran/ibrahim.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=15</loc>
+    <loc>https://gradiend.vercel.app/quran/al-hijr.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=16</loc>
+    <loc>https://gradiend.vercel.app/quran/an-nahl.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=17</loc>
+    <loc>https://gradiend.vercel.app/quran/al-isra.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=18</loc>
+    <loc>https://gradiend.vercel.app/quran/al-kahf.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=19</loc>
+    <loc>https://gradiend.vercel.app/quran/maryam.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=20</loc>
+    <loc>https://gradiend.vercel.app/quran/ta-ha.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=21</loc>
+    <loc>https://gradiend.vercel.app/quran/al-anbiya.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=22</loc>
+    <loc>https://gradiend.vercel.app/quran/al-hajj.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=23</loc>
+    <loc>https://gradiend.vercel.app/quran/al-muminun.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=24</loc>
+    <loc>https://gradiend.vercel.app/quran/an-nur.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=25</loc>
+    <loc>https://gradiend.vercel.app/quran/al-furqan.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=26</loc>
+    <loc>https://gradiend.vercel.app/quran/asy-syuara.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=27</loc>
+    <loc>https://gradiend.vercel.app/quran/an-naml.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=28</loc>
+    <loc>https://gradiend.vercel.app/quran/al-qasas.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=29</loc>
+    <loc>https://gradiend.vercel.app/quran/al-ankabut.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=30</loc>
+    <loc>https://gradiend.vercel.app/quran/ar-rum.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=31</loc>
+    <loc>https://gradiend.vercel.app/quran/luqman.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=32</loc>
+    <loc>https://gradiend.vercel.app/quran/as-sajdah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=33</loc>
+    <loc>https://gradiend.vercel.app/quran/al-ahzab.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=34</loc>
+    <loc>https://gradiend.vercel.app/quran/saba.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=35</loc>
+    <loc>https://gradiend.vercel.app/quran/fatir.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=36</loc>
+    <loc>https://gradiend.vercel.app/quran/ya-sin.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=37</loc>
+    <loc>https://gradiend.vercel.app/quran/as-saffat.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=38</loc>
+    <loc>https://gradiend.vercel.app/quran/sad.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=39</loc>
+    <loc>https://gradiend.vercel.app/quran/az-zumar.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=40</loc>
+    <loc>https://gradiend.vercel.app/quran/gafir.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=41</loc>
+    <loc>https://gradiend.vercel.app/quran/fussilat.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=42</loc>
+    <loc>https://gradiend.vercel.app/quran/asy-syura.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=43</loc>
+    <loc>https://gradiend.vercel.app/quran/az-zukhruf.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=44</loc>
+    <loc>https://gradiend.vercel.app/quran/ad-dukhan.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=45</loc>
+    <loc>https://gradiend.vercel.app/quran/al-jasiyah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=46</loc>
+    <loc>https://gradiend.vercel.app/quran/al-ahqaf.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=47</loc>
+    <loc>https://gradiend.vercel.app/quran/muhammad.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=48</loc>
+    <loc>https://gradiend.vercel.app/quran/al-fath.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=49</loc>
+    <loc>https://gradiend.vercel.app/quran/al-hujurat.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=50</loc>
+    <loc>https://gradiend.vercel.app/quran/qaf.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=51</loc>
+    <loc>https://gradiend.vercel.app/quran/az-zariyat.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=52</loc>
+    <loc>https://gradiend.vercel.app/quran/at-tur.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=53</loc>
+    <loc>https://gradiend.vercel.app/quran/an-najm.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=54</loc>
+    <loc>https://gradiend.vercel.app/quran/al-qamar.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=55</loc>
+    <loc>https://gradiend.vercel.app/quran/ar-rahman.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=56</loc>
+    <loc>https://gradiend.vercel.app/quran/al-waqiah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=57</loc>
+    <loc>https://gradiend.vercel.app/quran/al-hadid.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=58</loc>
+    <loc>https://gradiend.vercel.app/quran/al-mujadalah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=59</loc>
+    <loc>https://gradiend.vercel.app/quran/al-hasyr.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=60</loc>
+    <loc>https://gradiend.vercel.app/quran/al-mumtahanah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=61</loc>
+    <loc>https://gradiend.vercel.app/quran/as-saff.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=62</loc>
+    <loc>https://gradiend.vercel.app/quran/al-jumuah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=63</loc>
+    <loc>https://gradiend.vercel.app/quran/al-munafiqun.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=64</loc>
+    <loc>https://gradiend.vercel.app/quran/at-tagabun.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=65</loc>
+    <loc>https://gradiend.vercel.app/quran/at-talaq.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=66</loc>
+    <loc>https://gradiend.vercel.app/quran/at-tahrim.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=67</loc>
+    <loc>https://gradiend.vercel.app/quran/al-mulk.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=68</loc>
+    <loc>https://gradiend.vercel.app/quran/al-qalam.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=69</loc>
+    <loc>https://gradiend.vercel.app/quran/al-haqqah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=70</loc>
+    <loc>https://gradiend.vercel.app/quran/al-maarij.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=71</loc>
+    <loc>https://gradiend.vercel.app/quran/nuh.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=72</loc>
+    <loc>https://gradiend.vercel.app/quran/al-jinn.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=73</loc>
+    <loc>https://gradiend.vercel.app/quran/al-muzzammil.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=74</loc>
+    <loc>https://gradiend.vercel.app/quran/al-muddassir.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=75</loc>
+    <loc>https://gradiend.vercel.app/quran/al-qiyamah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=76</loc>
+    <loc>https://gradiend.vercel.app/quran/al-insan.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=77</loc>
+    <loc>https://gradiend.vercel.app/quran/al-mursalat.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=78</loc>
+    <loc>https://gradiend.vercel.app/quran/an-naba.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=79</loc>
+    <loc>https://gradiend.vercel.app/quran/an-naziat.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=80</loc>
+    <loc>https://gradiend.vercel.app/quran/abasa.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=81</loc>
+    <loc>https://gradiend.vercel.app/quran/at-takwir.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=82</loc>
+    <loc>https://gradiend.vercel.app/quran/al-infitar.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=83</loc>
+    <loc>https://gradiend.vercel.app/quran/al-mutaffifin.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=84</loc>
+    <loc>https://gradiend.vercel.app/quran/al-insyiqaq.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=85</loc>
+    <loc>https://gradiend.vercel.app/quran/al-buruj.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=86</loc>
+    <loc>https://gradiend.vercel.app/quran/at-tariq.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=87</loc>
+    <loc>https://gradiend.vercel.app/quran/al-ala.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=88</loc>
+    <loc>https://gradiend.vercel.app/quran/al-gasyiyah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=89</loc>
+    <loc>https://gradiend.vercel.app/quran/al-fajr.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=90</loc>
+    <loc>https://gradiend.vercel.app/quran/al-balad.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=91</loc>
+    <loc>https://gradiend.vercel.app/quran/asy-syams.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=92</loc>
+    <loc>https://gradiend.vercel.app/quran/al-lail.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=93</loc>
+    <loc>https://gradiend.vercel.app/quran/ad-duha.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=94</loc>
+    <loc>https://gradiend.vercel.app/quran/asy-syarh.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=95</loc>
+    <loc>https://gradiend.vercel.app/quran/at-tin.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=96</loc>
+    <loc>https://gradiend.vercel.app/quran/al-alaq.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=97</loc>
+    <loc>https://gradiend.vercel.app/quran/al-qadr.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=98</loc>
+    <loc>https://gradiend.vercel.app/quran/al-bayyinah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=99</loc>
+    <loc>https://gradiend.vercel.app/quran/az-zalzalah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=100</loc>
+    <loc>https://gradiend.vercel.app/quran/al-adiyat.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=101</loc>
+    <loc>https://gradiend.vercel.app/quran/al-qariah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=102</loc>
+    <loc>https://gradiend.vercel.app/quran/at-takasur.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=103</loc>
+    <loc>https://gradiend.vercel.app/quran/al-asr.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=104</loc>
+    <loc>https://gradiend.vercel.app/quran/al-humazah.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=105</loc>
+    <loc>https://gradiend.vercel.app/quran/al-fil.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=106</loc>
+    <loc>https://gradiend.vercel.app/quran/quraisy.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=107</loc>
+    <loc>https://gradiend.vercel.app/quran/al-maun.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=108</loc>
+    <loc>https://gradiend.vercel.app/quran/al-kausar.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=109</loc>
+    <loc>https://gradiend.vercel.app/quran/al-kafirun.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=110</loc>
+    <loc>https://gradiend.vercel.app/quran/an-nasr.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=111</loc>
+    <loc>https://gradiend.vercel.app/quran/al-lahab.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=112</loc>
+    <loc>https://gradiend.vercel.app/quran/al-ikhlas.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=113</loc>
+    <loc>https://gradiend.vercel.app/quran/al-falaq.html</loc>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gradiend.vercel.app/quran.html?s=114</loc>
+    <loc>https://gradiend.vercel.app/quran/an-nas.html</loc>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gradiend.vercel.app/artikel/pelantikan-gabungan-ekskul-2026-2026-11-20.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://gradiend.vercel.app/artikel/phbi-maulid-gema-2026.html</loc>
     <lastmod>2026-09-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gradiend.vercel.app/artikel/membangun-generasi-qur-ani-2026-07-24.html</loc>
+    <lastmod>2026-07-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gradiend.vercel.app/artikel/inovasi-baru-rohis-gradiend-32-sman-62-jakarta-rut-2026-07-21.html</loc>
+    <lastmod>2026-07-21</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

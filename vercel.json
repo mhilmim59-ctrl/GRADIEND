@@ -1,58 +1,1426 @@
 {
-  "buildCommand": "node scripts/build-seo.js",
-  "outputDirectory": ".",
-  "redirects": [
-    {
-      "source": "/index.html",
-      "destination": "/",
-      "permanent": true
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/artikel/:id.html",
-      "destination": "/artikel.html"
-    }
-  ],
-  "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "strict-origin-when-cross-origin"
-        },
-        {
-          "key": "X-Frame-Options",
-          "value": "SAMEORIGIN"
-        },
-        {
-          "key": "Permissions-Policy",
-          "value": "geolocation=(self), camera=(), microphone=()"
-        }
-      ]
-    },
-    {
-      "source": "/assets/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400, stale-while-revalidate=604800"
-        }
-      ]
-    },
-    {
-      "source": "/(favicon.ico|site.webmanifest)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400"
-        }
-      ]
-    }
-  ]
+    "buildCommand":  "node scripts/build-seo.js",
+    "outputDirectory":  ".",
+    "redirects":  [
+                      {
+                          "source":  "/index.html",
+                          "destination":  "/",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "1"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-fatihah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "2"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-baqarah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "3"
+                                      }
+                                  ],
+                          "destination":  "/quran/ali-imran.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "4"
+                                      }
+                                  ],
+                          "destination":  "/quran/an-nisa.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "5"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-maidah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "6"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-anam.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "7"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-araf.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "8"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-anfal.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "9"
+                                      }
+                                  ],
+                          "destination":  "/quran/at-taubah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "10"
+                                      }
+                                  ],
+                          "destination":  "/quran/yunus.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "11"
+                                      }
+                                  ],
+                          "destination":  "/quran/hud.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "12"
+                                      }
+                                  ],
+                          "destination":  "/quran/yusuf.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "13"
+                                      }
+                                  ],
+                          "destination":  "/quran/ar-rad.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "14"
+                                      }
+                                  ],
+                          "destination":  "/quran/ibrahim.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "15"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-hijr.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "16"
+                                      }
+                                  ],
+                          "destination":  "/quran/an-nahl.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "17"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-isra.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "18"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-kahf.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "19"
+                                      }
+                                  ],
+                          "destination":  "/quran/maryam.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "20"
+                                      }
+                                  ],
+                          "destination":  "/quran/ta-ha.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "21"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-anbiya.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "22"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-hajj.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "23"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-muminun.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "24"
+                                      }
+                                  ],
+                          "destination":  "/quran/an-nur.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "25"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-furqan.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "26"
+                                      }
+                                  ],
+                          "destination":  "/quran/asy-syuara.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "27"
+                                      }
+                                  ],
+                          "destination":  "/quran/an-naml.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "28"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-qasas.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "29"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-ankabut.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "30"
+                                      }
+                                  ],
+                          "destination":  "/quran/ar-rum.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "31"
+                                      }
+                                  ],
+                          "destination":  "/quran/luqman.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "32"
+                                      }
+                                  ],
+                          "destination":  "/quran/as-sajdah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "33"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-ahzab.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "34"
+                                      }
+                                  ],
+                          "destination":  "/quran/saba.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "35"
+                                      }
+                                  ],
+                          "destination":  "/quran/fatir.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "36"
+                                      }
+                                  ],
+                          "destination":  "/quran/ya-sin.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "37"
+                                      }
+                                  ],
+                          "destination":  "/quran/as-saffat.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "38"
+                                      }
+                                  ],
+                          "destination":  "/quran/sad.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "39"
+                                      }
+                                  ],
+                          "destination":  "/quran/az-zumar.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "40"
+                                      }
+                                  ],
+                          "destination":  "/quran/gafir.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "41"
+                                      }
+                                  ],
+                          "destination":  "/quran/fussilat.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "42"
+                                      }
+                                  ],
+                          "destination":  "/quran/asy-syura.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "43"
+                                      }
+                                  ],
+                          "destination":  "/quran/az-zukhruf.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "44"
+                                      }
+                                  ],
+                          "destination":  "/quran/ad-dukhan.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "45"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-jasiyah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "46"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-ahqaf.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "47"
+                                      }
+                                  ],
+                          "destination":  "/quran/muhammad.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "48"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-fath.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "49"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-hujurat.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "50"
+                                      }
+                                  ],
+                          "destination":  "/quran/qaf.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "51"
+                                      }
+                                  ],
+                          "destination":  "/quran/az-zariyat.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "52"
+                                      }
+                                  ],
+                          "destination":  "/quran/at-tur.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "53"
+                                      }
+                                  ],
+                          "destination":  "/quran/an-najm.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "54"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-qamar.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "55"
+                                      }
+                                  ],
+                          "destination":  "/quran/ar-rahman.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "56"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-waqiah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "57"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-hadid.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "58"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-mujadalah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "59"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-hasyr.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "60"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-mumtahanah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "61"
+                                      }
+                                  ],
+                          "destination":  "/quran/as-saff.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "62"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-jumuah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "63"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-munafiqun.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "64"
+                                      }
+                                  ],
+                          "destination":  "/quran/at-tagabun.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "65"
+                                      }
+                                  ],
+                          "destination":  "/quran/at-talaq.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "66"
+                                      }
+                                  ],
+                          "destination":  "/quran/at-tahrim.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "67"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-mulk.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "68"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-qalam.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "69"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-haqqah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "70"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-maarij.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "71"
+                                      }
+                                  ],
+                          "destination":  "/quran/nuh.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "72"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-jinn.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "73"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-muzzammil.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "74"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-muddassir.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "75"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-qiyamah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "76"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-insan.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "77"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-mursalat.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "78"
+                                      }
+                                  ],
+                          "destination":  "/quran/an-naba.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "79"
+                                      }
+                                  ],
+                          "destination":  "/quran/an-naziat.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "80"
+                                      }
+                                  ],
+                          "destination":  "/quran/abasa.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "81"
+                                      }
+                                  ],
+                          "destination":  "/quran/at-takwir.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "82"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-infitar.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "83"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-mutaffifin.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "84"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-insyiqaq.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "85"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-buruj.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "86"
+                                      }
+                                  ],
+                          "destination":  "/quran/at-tariq.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "87"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-ala.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "88"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-gasyiyah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "89"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-fajr.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "90"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-balad.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "91"
+                                      }
+                                  ],
+                          "destination":  "/quran/asy-syams.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "92"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-lail.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "93"
+                                      }
+                                  ],
+                          "destination":  "/quran/ad-duha.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "94"
+                                      }
+                                  ],
+                          "destination":  "/quran/asy-syarh.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "95"
+                                      }
+                                  ],
+                          "destination":  "/quran/at-tin.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "96"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-alaq.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "97"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-qadr.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "98"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-bayyinah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "99"
+                                      }
+                                  ],
+                          "destination":  "/quran/az-zalzalah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "100"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-adiyat.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "101"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-qariah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "102"
+                                      }
+                                  ],
+                          "destination":  "/quran/at-takasur.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "103"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-asr.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "104"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-humazah.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "105"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-fil.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "106"
+                                      }
+                                  ],
+                          "destination":  "/quran/quraisy.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "107"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-maun.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "108"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-kausar.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "109"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-kafirun.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "110"
+                                      }
+                                  ],
+                          "destination":  "/quran/an-nasr.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "111"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-lahab.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "112"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-ikhlas.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "113"
+                                      }
+                                  ],
+                          "destination":  "/quran/al-falaq.html",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/quran.html",
+                          "has":  [
+                                      {
+                                          "type":  "query",
+                                          "key":  "s",
+                                          "value":  "114"
+                                      }
+                                  ],
+                          "destination":  "/quran/an-nas.html",
+                          "permanent":  true
+                      }
+                  ],
+    "rewrites":  [
+                     {
+                         "source":  "/artikel/:id.html",
+                         "destination":  "/artikel.html"
+                     }
+                 ],
+    "headers":  [
+                    {
+                        "source":  "/(.*)",
+                        "headers":  [
+                                        {
+                                            "key":  "X-Content-Type-Options",
+                                            "value":  "nosniff"
+                                        },
+                                        {
+                                            "key":  "Referrer-Policy",
+                                            "value":  "strict-origin-when-cross-origin"
+                                        },
+                                        {
+                                            "key":  "X-Frame-Options",
+                                            "value":  "SAMEORIGIN"
+                                        },
+                                        {
+                                            "key":  "Permissions-Policy",
+                                            "value":  "geolocation=(self), camera=(), microphone=()"
+                                        }
+                                    ]
+                    },
+                    {
+                        "source":  "/assets/(.*)",
+                        "headers":  [
+                                        {
+                                            "key":  "Cache-Control",
+                                            "value":  "public, max-age=86400, stale-while-revalidate=604800"
+                                        }
+                                    ]
+                    },
+                    {
+                        "source":  "/(favicon.ico|site.webmanifest)",
+                        "headers":  [
+                                        {
+                                            "key":  "Cache-Control",
+                                            "value":  "public, max-age=86400"
+                                        }
+                                    ]
+                    }
+                ]
 }
