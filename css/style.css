@@ -583,3 +583,6 @@ a.ib-card{display:block;color:inherit}a.ib-card:hover{transform:translateY(-2px)
 .jam-hijri strong{color:var(--green)}
 body.dark .jam-hijri{background:#0a2a20;border-color:#1c4535}
 body.dark .jam-hijri b,body.dark .jam-hijri strong{color:var(--gold2)}
+.jam-hijri .koreksi{display:inline-flex;gap:6px}
+.jam-hijri button{padding:4px 10px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:13px;cursor:pointer}
+.jam-hijri button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
