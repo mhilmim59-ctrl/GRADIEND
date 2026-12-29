@@ -575,3 +575,11 @@ a.ib-card{display:block;color:inherit}a.ib-card:hover{transform:translateY(-2px)
 .fk-calc select.fk-in{appearance:auto}
 @media(max-width:700px){.fk-calc-card[style*="span 2"]{grid-column:auto!important}}
 .fk-calc-card .ib-table{min-width:0;font-size:13px}
+
+/* jam + tanggal di Beranda */
+.jam-hijri{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;margin-top:20px;padding:16px 22px}
+.jam-hijri[hidden]{display:none}
+.jam-hijri b{font-size:28px;color:var(--green);font-variant-numeric:tabular-nums}
+.jam-hijri strong{color:var(--green)}
+body.dark .jam-hijri{background:#0a2a20;border-color:#1c4535}
+body.dark .jam-hijri b,body.dark .jam-hijri strong{color:var(--gold2)}
