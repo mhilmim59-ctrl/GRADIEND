@@ -201,7 +201,77 @@ window.GRADIEND_KEAJAIBAN = [
     terjemah: "Demi langit yang mengembalikan.",
     ref: "QS. Ath-Thariq: 11",
     sains: "“Raj'” berarti mengembalikan. Atmosfer mengembalikan air ke Bumi lewat hujan dalam siklus air. Lapisan ionosfer memantulkan gelombang radio sehingga siaran dapat menjangkau tempat yang jauh, dan atmosfer juga memantulkan sebagian panas dan cahaya kembali ke angkasa.",
-    catatan: "Mayoritas mufasir klasik, termasuk Ibnu Abbas, memaknai “raj'” sebagai hujan yang kembali turun berulang-ulang. Pemaknaan lain merupakan tafsir ilmi." }
+    catatan: "Mayoritas mufasir klasik, termasuk Ibnu Abbas, memaknai “raj'” sebagai hujan yang kembali turun berulang-ulang. Pemaknaan lain merupakan tafsir ilmi." },
+
+  { judul: "Matahari Berjalan di Lintasannya", ikon: "fa-route",
+    ar: "وَٱلشَّمۡسُ تَجۡرِي لِمُسۡتَقَرّٖ لَّهَاۚ ذَٰلِكَ تَقۡدِيرُ ٱلۡعَزِيزِ ٱلۡعَلِيمِ",
+    terjemah: "Dan matahari berjalan di tempat peredarannya. Demikianlah ketetapan (Allah) Yang Mahaperkasa, Maha Mengetahui.",
+    ref: "QS. Yasin: 38",
+    sains: "Matahari tidak diam. Bersama planet-planetnya ia mengelilingi pusat galaksi Bima Sakti dengan kecepatan sekitar 230 km per detik, satu putaran memakan waktu kira-kira 230 juta tahun.",
+    catatan: "Para mufasir juga memaknai “mustaqarr” sebagai tempat atau batas akhir perjalanan matahari, termasuk berakhirnya peredaran itu pada hari Kiamat." },
+
+  { judul: "Fase-fase Bulan", ikon: "fa-circle-half-stroke",
+    ar: "وَٱلۡقَمَرَ قَدَّرۡنَٰهُ مَنَازِلَ حَتَّىٰ عَادَ كَٱلۡعُرۡجُونِ ٱلۡقَدِيمِ",
+    terjemah: "Dan telah Kami tetapkan tempat peredaran bagi bulan, sehingga kembalilah ia seperti bentuk tandan yang tua.",
+    ref: "QS. Yasin: 39",
+    sains: "Bentuk Bulan yang kita lihat berubah dari sabit, separuh, purnama, lalu sabit tipis lagi karena posisinya terhadap Bumi dan Matahari berubah. Siklusnya sekitar 29,5 hari dan menjadi dasar kalender hijriah.",
+    catatan: "Fase Bulan sudah diamati manusia sejak dulu. Ayat ini menekankan keteraturan ketetapan Allah, yang juga dipakai untuk menentukan awal bulan." },
+
+  { judul: "Tiga Kegelapan dalam Rahim", ikon: "fa-person-pregnant",
+    ar: "يَخۡلُقُكُمۡ فِي بُطُونِ أُمَّهَٰتِكُمۡ خَلۡقٗا مِّنۢ بَعۡدِ خَلۡقٖ فِي ظُلُمَٰتٖ ثَلَٰثٖ",
+    terjemah: "Dia menjadikan kamu dalam perut ibumu kejadian demi kejadian dalam tiga kegelapan.",
+    ref: "QS. Az-Zumar: 6",
+    sains: "Janin tumbuh bertahap dan terlindung oleh beberapa lapisan, misalnya dinding perut ibu, dinding rahim, dan selaput ketuban.",
+    catatan: "Para mufasir klasik umumnya menyebut tiga kegelapan itu sebagai perut, rahim, dan selaput pembungkus janin." },
+
+  { judul: "Dada Sesak Saat Naik ke Langit", ikon: "fa-lungs",
+    ar: "يَجۡعَلۡ صَدۡرَهُۥ ضَيِّقًا حَرَجٗا كَأَنَّمَا يَصَّعَّدُ فِي ٱلسَّمَآءِ",
+    terjemah: "Dia jadikan dadanya sempit dan sesak, seakan-akan dia (sedang) mendaki ke langit.",
+    ref: "QS. Al-An'am: 125",
+    sains: "Makin tinggi dari permukaan laut, tekanan udara dan tekanan oksigen makin rendah. Di dataran sangat tinggi orang bisa sesak napas dan mengalami hipoksia.",
+    catatan: "Ayat ini perumpamaan tentang hati yang berat menerima petunjuk. Kaitan dengan tekanan udara adalah tafsir ilmi." },
+
+  { judul: "Awan Bertumpuk dan Hujan Es", ikon: "fa-cloud-meatball",
+    ar: "أَلَمۡ تَرَ أَنَّ ٱللَّهَ يُزۡجِي سَحَابٗا ثُمَّ يُؤَلِّفُ بَيۡنَهُۥ ثُمَّ يَجۡعَلُهُۥ رُكَامٗا فَتَرَى ٱلۡوَدۡقَ يَخۡرُجُ مِنۡ خِلَٰلِهِۦ وَيُنَزِّلُ مِنَ ٱلسَّمَآءِ مِن جِبَالٖ فِيهَا مِنۢ بَرَدٖ فَيُصِيبُ بِهِۦ مَن يَشَآءُ وَيَصۡرِفُهُۥ عَن مَّن يَشَآءُۖ يَكَادُ سَنَا بَرۡقِهِۦ يَذۡهَبُ بِٱلۡأَبۡصَٰرِ",
+    terjemah: "Tidakkah engkau melihat bahwa Allah menggerakkan awan, mengumpulkannya, lalu menjadikannya bertumpuk-tumpuk, lalu engkau lihat hujan keluar dari celah-celahnya. Dia juga menurunkan es dari gumpalan awan seperti gunung. Kilauan kilatnya hampir menghilangkan penglihatan.",
+    ref: "QS. An-Nur: 43",
+    sains: "Awan kumulonimbus terbentuk dari penumpukan awan dan bisa menjulang lebih dari 10 km seperti gunung. Di awan jenis inilah terbentuk hujan lebat, hujan es, dan petir.",
+    catatan: "Ayat ini mengajak memperhatikan kekuasaan Allah atas hujan. Rincian fisika awan dipelajari lewat meteorologi." },
+
+  { judul: "Api dari Pohon yang Hijau", ikon: "fa-fire",
+    ar: "ٱلَّذِي جَعَلَ لَكُم مِّنَ ٱلشَّجَرِ ٱلۡأَخۡضَرِ نَارٗا فَإِذَآ أَنتُم مِّنۡهُ تُوقِدُونَ",
+    terjemah: "Yaitu (Allah) yang menjadikan api untukmu dari kayu yang hijau, maka seketika itu kamu nyalakan (api) dari kayu itu.",
+    ref: "QS. Yasin: 80",
+    sains: "Lewat fotosintesis, daun hijau menyimpan energi matahari dalam bentuk senyawa pada tumbuhan. Saat kayu dibakar, energi itu dilepaskan lagi sebagai panas dan cahaya.",
+    catatan: "Mufasir klasik menyebut pohon Arab tertentu (markh dan ‘afar) yang dahannya digesekkan untuk menghasilkan api. Kaitan dengan fotosintesis adalah tafsir ilmi." },
+
+  { judul: "Menyusui Dua Tahun", ikon: "fa-baby-carriage",
+    ar: "وَٱلۡوَٰلِدَٰتُ يُرۡضِعۡنَ أَوۡلَٰدَهُنَّ حَوۡلَيۡنِ كَامِلَيۡنِۖ لِمَنۡ أَرَادَ أَن يُتِمَّ ٱلرَّضَاعَةَ",
+    terjemah: "Dan ibu-ibu hendaklah menyusui anak-anaknya selama dua tahun penuh, bagi yang ingin menyusui secara sempurna.",
+    ref: "QS. Al-Baqarah: 233",
+    sains: "WHO menganjurkan ASI eksklusif selama 6 bulan pertama, lalu diteruskan bersama makanan pendamping sampai usia 2 tahun atau lebih. ASI mengandung zat gizi dan antibodi yang membantu daya tahan bayi.",
+    catatan: "Dua tahun adalah penyempurnaan, bukan kewajiban mutlak. Ayat yang sama membolehkan menyapih lebih awal atas musyawarah kedua orang tua." },
+
+  { judul: "Ubun-ubun dan Otak Depan", ikon: "fa-brain",
+    ar: "كَلَّا لَئِن لَّمۡ يَنتَهِ لَنَسۡفَعَۢا بِٱلنَّاصِيَةِ نَاصِيَةٖ كَٰذِبَةٍ خَاطِئَةٖ",
+    terjemah: "Sungguh, jika dia tidak berhenti niscaya Kami tarik ubun-ubunnya, (yaitu) ubun-ubun orang yang mendustakan dan durhaka.",
+    ref: "QS. Al-'Alaq: 15-16",
+    sains: "Di balik dahi terdapat korteks prefrontal, bagian otak yang berperan dalam mengambil keputusan, merencanakan, dan mengendalikan perilaku. Sebagian penafsir ilmi mengaitkannya dengan penyebutan ubun-ubun yang “dusta”.",
+    catatan: "Dalam tafsir klasik, yang dimaksud adalah pemilik ubun-ubun itu (gaya bahasa majaz), dan menarik ubun-ubun menggambarkan kehinaan." },
+
+  { judul: "Tempat Beredarnya Bintang", ikon: "fa-star",
+    ar: "فَلَآ أُقۡسِمُ بِمَوَٰقِعِ ٱلنُّجُومِ وَإِنَّهُۥ لَقَسَمٞ لَّوۡ تَعۡلَمُونَ عَظِيمٌ",
+    terjemah: "Lalu Aku bersumpah dengan tempat beredarnya bintang-bintang. Dan sesungguhnya itu benar-benar sumpah yang besar sekiranya kamu mengetahui.",
+    ref: "QS. Al-Waqi'ah: 75-76",
+    sains: "Jarak bintang sangat jauh, dinyatakan dalam tahun cahaya. Cahaya yang kita lihat berangkat bertahun-tahun bahkan ribuan tahun lalu, sehingga kita melihat keadaan bintang di masa lampau.",
+    catatan: "Sebagian mufasir memaknai “mawaqi‘ an-nujum” sebagai tempat terbenamnya bintang, sebagian lain sebagai turunnya Al-Qur'an secara bertahap." },
+
+  { judul: "Air Sama, Rasa Berbeda", ikon: "fa-apple-whole",
+    ar: "وَفِي ٱلۡأَرۡضِ قِطَعٞ مُّتَجَٰوِرَٰتٞ وَجَنَّـٰتٞ مِّنۡ أَعۡنَٰبٖ وَزَرۡعٞ وَنَخِيلٞ صِنۡوَانٞ وَغَيۡرُ صِنۡوَانٖ يُسۡقَىٰ بِمَآءٖ وَٰحِدٖ وَنُفَضِّلُ بَعۡضَهَا عَلَىٰ بَعۡضٖ فِي ٱلۡأُكُلِۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّقَوۡمٖ يَعۡقِلُونَ",
+    terjemah: "Dan di bumi terdapat bagian-bagian yang berdampingan, kebun-kebun anggur, tanaman-tanaman, pohon kurma yang bercabang, dan yang tidak bercabang; disirami dengan air yang sama, tetapi Kami lebihkan tanaman yang satu dari yang lainnya dalam hal rasanya. Sungguh, pada yang demikian itu terdapat tanda-tanda (kebesaran Allah) bagi orang-orang yang berakal.",
+    ref: "QS. Ar-Ra'd: 4",
+    sains: "Tumbuhan yang disiram air sama dan tumbuh berdekatan bisa menghasilkan buah dengan rasa berbeda karena gen tiap tanaman menentukan gula, asam, dan aroma yang dibuatnya.",
+    catatan: "Ayat ini mengajak orang berakal merenungkan kekuasaan Allah. Genetika menjelaskan caranya, bukan menggantikan maknanya." }
 ];
 
 window.openKeajaiban = function () {
