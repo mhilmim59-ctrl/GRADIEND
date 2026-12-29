@@ -1,19 +1,4 @@
 {
-  "catatan": "Tanggal 1 tiap bulan Hijriah (kalender Kemenag). Setelah sidang isbat: cocokkan 'mulai', lalu ubah 'isbat' jadi true.",
-  "bulan": [
-    { "nama": "Rajab", "tahun": 1448, "mulai": "2026-12-10" },
-    { "nama": "Syakban", "tahun": 1448, "mulai": "2027-01-09" },
-    { "nama": "Ramadan", "tahun": 1448, "mulai": "2027-02-08", "isbat": false },
-    { "nama": "Syawal", "tahun": 1448, "mulai": "2027-03-10", "isbat": false },
-    { "nama": "Zulkaidah", "tahun": 1448, "mulai": "2027-04-08" },
-    { "nama": "Zulhijah", "tahun": 1448, "mulai": "2027-05-08", "isbat": false },
-    { "nama": "Muharam", "tahun": 1449, "mulai": "2027-06-06" },
-    { "nama": "Safar", "tahun": 1449, "mulai": "2027-07-06" },
-    { "nama": "Rabiulawal", "tahun": 1449, "mulai": "2027-08-04" },
-    { "nama": "Rabiulakhir", "tahun": 1449, "mulai": "2027-09-02" },
-    { "nama": "Jumadilawal", "tahun": 1449, "mulai": "2027-10-02" },
-    { "nama": "Jumadilakhir", "tahun": 1449, "mulai": "2027-10-31" },
-    { "nama": "Rajab", "tahun": 1449, "mulai": "2027-11-30" },
-    { "nama": "Syakban", "tahun": 1449, "mulai": "2027-12-29" }
-  ]
+  "catatan": "Isi hanya hasil sidang isbat. Kunci = tahun-bulan Hijriah (9 Ramadan, 10 Syawal, 12 Zulhijah), nilai = tanggal Masehi tanggal 1. Contoh: \"1448-9\": \"2027-02-08\"",
+  "isbat": {}
 }
