@@ -87,4 +87,12 @@ window.GRADIEND_QUOTES = [
   { type: "tokoh", text: "Pelan-pelan satu-persatu, tidak semua keinginan harus terkabul di satu waktu.", source: "Anonim" },
   { type: "tokoh", text: "Masa depan mungkin tak pernah bisa diprediksi, tetapi selalu bisa di bentuk oleh tindakan kita hari ini.", source: "Anonim" },
   { type: "tokoh", text: "Hidup ini adalah naskah yang sedang ditulis. Kamu tidak bisa menghapus bab yang telah lalu, tetapi kamu memegang pena penuh untuk menentukan seberapa megah bab selanjutnya akan berakhir.", source: "Anonim" },
+  { type: "tokoh", text: "Jangan sampai kau menghabiskan seluruh hidupmu untuk meratapi apa yang tidak kau miliki, hingga lupa mensyukuri hal-hal sederhana yang suatu hari nanti tak lagi bisa kau temui.", source: "Anonim" },
+  { type: "tokoh", text: "Jangan bilang kepada Allah kita punya masalah besar, bilang pada Masalah kalau kita punya Allah yang maha besar.", source: "Anonim" },
+  { type: "tokoh", text: "Katanya pengen bahagia, tapi disuruh ibadah aja susah. Bukan masalahmu yang berat, tapi sholatmu yang sering telat.", source: "Anonim" },
+  { type: "tokoh", text: "Berusaha tanpa berdoa itu sombong, berdoa tanpa usaha itu omong kosong.", source: "Anonim" },
+  { type: "tokoh", text: "Kita hidup di Darat, kalau sakit beli Obat. Cepatlah kau Bertaubat, sebelum matahari terbit dari Barat.", source: "Anonim" },
+  { type: "tokoh", text: "Manusia bisa membuatmu sakit sedangkan Allah membuatmu bangkit. Manusia bisa membuatmu terluka, sedangkan Allah membuatmu bahagia.", source: "Anonim" },
+  { type: "tokoh", text: "Pacarnya dipentingin, sholatnya ditinggalin. Terkadang kita terlalu banyak menikmati hal-hal duniawi, hingga melupakan tujuan kita hidup di bumi.", source: "Anonim" },
+ { type: "tokoh", text: "Jangan takut doamu tidak akan dikabulkan, tapi takutlah ketika kamu tidak mampu lagi untuk berdoa.", source: "Anonim" },
 ];
